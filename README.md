@@ -17,3 +17,5 @@ npm run preview
 ```
 
 The site is intentionally independent from the older portfolio repository. It contains resume-backed profile details, research experience, education, competitive-programming signals, and seven selected projects with repository, paper, or live links.
+
+The production site is deployed through the `abhijaat-editorial-portfolio` Vercel project.
