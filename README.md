@@ -1,6 +1,6 @@
-# Nandini Editorial Portfolio
+# Abhijaat Editorial Portfolio
 
-A no-photo portfolio for Nandini Prasad, shaped as an editorial research lab: applied ML, systems work, and project-specific visual worlds.
+A no-photo portfolio for Abhijaat Krishna, shaped as an editorial research lab: applied ML, systems work, and project-specific visual worlds.
 
 ## Local development
 
@@ -16,4 +16,4 @@ npm run build
 npm run preview
 ```
 
-The site is intentionally independent from the existing `nandini-portfolio` repository. It contains resume-backed profile details, research experience, leadership, skills, and five completed projects with repository/live links.
+The site is intentionally independent from the older portfolio repository. It contains resume-backed profile details, research experience, education, competitive-programming signals, and seven selected projects with repository, paper, or live links.
